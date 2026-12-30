@@ -1,10 +1,28 @@
-export function Sobre(){
-  return(
-    <div>
-      <h1>Bem vindo a pagina contatos!</h1>
+import { Link, useNavigate } from "react-router";
 
-      <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum perferendis incidunt libero numquam eius dolorem modi doloribus quam delectus totam nesciunt, laboriosam suscipit accusamus non sequi placeat. Recusandae, enim accusamus! Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi consequuntur eum, dolor repellendus laboriosam temporibus ipsam, aliquid, impedit iste natus ab nisi fuga odit recusandae corrupti ullam. Mollitia, laboriosam ab.</h3>
-      <h5>totos os direitos reservados</h5>
+export function Sobre() {
+
+  let navigate = useNavigate();
+
+  function navegaPagina() {
+    navigate('/contatos')
+  }
+
+  return (
+    <div>
+      <h1>Bem vindo a Sobre</h1>
+      <p>Sobre a empresa teste 123 aqui vai toda descrição</p>
+
+      <br />
+
+      <Link to="/">
+        Ir para Home
+      </Link>
+      <br />
+
+      <button onClick={navegaPagina}>
+        Ir para pagina Contatos
+      </button>
     </div>
   )
 }

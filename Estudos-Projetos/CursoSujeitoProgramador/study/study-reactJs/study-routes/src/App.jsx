@@ -1,11 +1,7 @@
-import './App.css'
-import { RoutesApp } from "./routes"
+import { RoutesApp } from "./routes";
 
-function App() {
-
+export default function App() {
   return (
-    <RoutesApp/>
+    <RoutesApp />
   )
 }
-
-export default App

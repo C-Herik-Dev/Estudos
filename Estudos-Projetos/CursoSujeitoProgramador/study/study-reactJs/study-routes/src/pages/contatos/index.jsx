@@ -1,10 +1,20 @@
-export function Contatos(){
-  return(
-    <div>
-      <h1>Bem vindo a pagina contatos!</h1>
+import { Link } from "react-router";
 
-      <h3>telefone: 88 9 98099298</h3>
-      <h3>email:teste@teste.com</h3>
+
+export function Contatos() {
+  return (
+    <div>
+      <h1>Bem vindo a página contatos</h1>
+      <h3>Telefone: (xx) 12939123921</h3>
+
+      <br />
+      <Link to="/">
+        Ir para home
+      </Link>
+      <br />
+      <Link to="/sobre">
+        Ir para Sobre
+      </Link>
     </div>
   )
 }
